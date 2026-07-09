@@ -23,7 +23,13 @@ git push
 
 
 Chỗ note.txt
-file màu xanh : file mới tạo
+file màu xanh lá : file mới tạo
+file xanh dương : file có thay đổi
 
 
 U : untracked (chưa đc theo dõi)
+M : modifier (	đã chỉnh sửa)
+A : added (đã thêm vào vùng chờ)
+D :  delete   (đã xóa)
+R :  rename   (đã đổi tên)
+C :  conflix  (xung đột)
