@@ -1,0 +1,29 @@
+     Kiểm tra cấu hình
+git config --global user.name 
+git config --global user.email
+git init : thông báo sẽ git cho folder này chỉ làm 1 lần cho mỗi dự án
+git remote add origin đường dẫn : kết nối folder hiện tại với repo trên git
+VD : git remote add origin https://github.com/DoHoangPhuc-Dev-SE/BC96-GIT-B10.git
+git remove -v : Kiểm tra lại thông tin
+
+
+     --Đẩy code lên github--
+
+git add .
+
+git commit -m "noidung commit "
+
+git push
+     ở lần push (lần đầu) (github có hỗ trợ nhắc)
+     git push -u origin main/master
+
+     lần bình thường (not first)
+
+
+
+
+Chỗ note.txt
+file màu xanh : file mới tạo
+
+
+U : untracked (chưa đc theo dõi)
