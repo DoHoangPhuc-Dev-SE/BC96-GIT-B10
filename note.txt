@@ -7,11 +7,11 @@ VD : git remote add origin https://github.com/DoHoangPhuc-Dev-SE/BC96-GIT-B10.gi
 git remove -v : Kiểm tra lại thông tin
 
 
-     --Đẩy code lên github--
+          --Đẩy code lên github--
 
 git add .
 
-git commit -m "noidung commit "
+git commit -m "noi dung commit "
 
 git push
      ở lần push (lần đầu) (github có hỗ trợ nhắc)
@@ -37,3 +37,6 @@ C :  conflix  (xung đột)
 
 git checkout : đi đến lần commit nào đó , đi đến master
 branch : nhánh
+
+git status : để kiểm tra trạng thái của cái source 
+hello
