@@ -37,3 +37,4 @@ C :  conflix  (xung đột)
 
 git checkout : đi đến lần commit nào đó , đi đến master
 branch : nhánh
+dòng code edit trực tiếp trên github online
