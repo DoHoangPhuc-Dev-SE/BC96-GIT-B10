@@ -33,3 +33,7 @@ A : added (đã thêm vào vùng chờ)
 D :  delete   (đã xóa)
 R :  rename   (đã đổi tên)
 C :  conflix  (xung đột)
+
+
+git checkout : đi đến lần commit nào đó , đi đến master
+branch : nhánh
